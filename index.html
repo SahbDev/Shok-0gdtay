@@ -997,7 +997,7 @@
         </button>
 
         <div class="audio-vol-pop" id="audio-vol-pop">
-          <input type="range" id="audio-vol-slider" min="0" max="100" value="5" aria-label="Volume">
+          <input type="range" id="audio-vol-slider" min="0" max="100" value="35" aria-label="Volume">
         </div>
       </div>
 
@@ -1281,7 +1281,7 @@
   }
 
   function startMusicPlayback() {
-    const targetVol = Number(volSlider.value) || 5;
+    const targetVol = Number(volSlider.value) || 35;
     hasStartedPlayback = true;
     isPlayingState = true;
     isMutedState = false;
@@ -1343,7 +1343,7 @@
       events: {
         onReady: function (e) {
           playerReady = true;
-          const targetVol = Number(volSlider.value) || 5;
+          const targetVol = Number(volSlider.value) || 35;
           e.target.setVolume(targetVol);
 
           if (autoplayRequestedByGate) {
@@ -1405,7 +1405,7 @@
       renderButtons();
       bgPlayer.pauseVideo();
     } else {
-      const targetVol = Number(volSlider.value) || 5;
+      const targetVol = Number(volSlider.value) || 35;
       hasStartedPlayback = true;
       isPlayingState = true;
       if (targetVol > 0) {
@@ -1423,7 +1423,7 @@
     if (!playerReady || !bgPlayer) return;
 
     if (isMutedState) {
-      const targetVol = Number(volSlider.value) > 0 ? Number(volSlider.value) : 5;
+      const targetVol = Number(volSlider.value) > 0 ? Number(volSlider.value) : 35;
       volSlider.value = String(targetVol);
       isMutedState = false;
       renderButtons();
