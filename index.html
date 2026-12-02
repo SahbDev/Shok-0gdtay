@@ -577,6 +577,51 @@
   }
   .muted{color:var(--muted)}
 
+  /* Unified Package Block Matching Look Frame Aesthetics & Controlled Scale */
+  .package-block{
+    width:100%;
+    background:linear-gradient(180deg, #212121 0%, #1d1d1d 100%);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:22px;
+    margin:24px auto 34px;
+    box-shadow:0 14px 34px rgba(0,0,0,.32);
+    display:flex;
+    flex-direction:column;
+    gap:26px;
+  }
+  .package-slot{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .package-frame{
+    width:100%;
+    max-width:480px;
+    background:#141414;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:8px;
+    overflow:hidden;
+    cursor:zoom-in;
+    box-shadow:0 10px 24px rgba(0,0,0,.35);
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .package-frame:hover{
+    border-color:rgba(255,255,255,.22);
+    transform:translateY(-1px);
+  }
+  .package-frame img{
+    width:100%;
+    height:auto;
+    max-height:520px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto;
+  }
+  .package-slot .caption{
+    margin:10px auto 0;
+  }
+
   /* Outfit / Modern Look Card */
   .outfit-card{
     width:100%;
@@ -895,6 +940,7 @@
     .avatar-frame{width:98px;height:98px;margin-top:-49px}
     .entry-logo{width:92px;height:92px}
     .outfit-card{grid-template-columns:1fr;gap:20px;padding:16px}
+    .package-block{padding:16px;gap:20px}
     .outfit-photo{max-width:340px;margin:0 auto}
     .top-right{display:none}
     .cover-caption{right:18px}
@@ -1152,6 +1198,29 @@
         <a href="https://youtu.be/l04fKTa6PFI" target="_blank" rel="noopener">Open directly on YouTube ↗</a>
       </div>
     </section>
+
+    <hr class="rule">
+
+    <!-- Unified Package Block: Stylecard HUD + Package Printscreen -->
+    <div class="package-block" id="package-preview">
+      <div class="package-slot">
+        <div class="package-frame media-zoom">
+          <img data-gyazo="https://gyazo.com/65f64bbb8925f4703c23534ee6770911" alt="Stylecard HUD included in the final package">
+        </div>
+        <div class="caption">
+          <span class="caption-meta">Stylecard HUD included in the final package</span>
+        </div>
+      </div>
+
+      <div class="package-slot">
+        <div class="package-frame media-zoom">
+          <img data-gyazo="https://gyazo.com/a9e76452fe8067257351c28fcdb52330" alt="Inside your package - Printscreen">
+        </div>
+        <div class="caption">
+          <span class="caption-meta">Inside your package - Printscreen</span>
+        </div>
+      </div>
+    </div>
 
     <section id="social-links" class="block">
       <h2>02. Social Links</h2>
